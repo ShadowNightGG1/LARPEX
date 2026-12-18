@@ -1,0 +1,23 @@
+# Binarios
+*.exe *.dll *.so *.dylib bin/ larp.before-*.exe
+
+# Cache y datos
+cache/ data/ logs/
+
+# Build
+source/*/target/ **/target/ *.rlib *.rmeta *.o *.a Cargo.lock
+
+# Game
+game-dir.txt *.vfs0
+
+# Sistema
+.DS_Store Thumbs.db *.swp *~
+
+# IDE
+.vscode/ .idea/ *.sublime-*
+
+# Backups
+backups/ backup-*/ estado-*/
+
+# Usuario
+user.env user.ps1 settings.ini
